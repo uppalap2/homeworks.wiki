@@ -1,7 +1,7 @@
 ```
 Author: uppalap2
 Branch: homework_2
-Commit: aa2191d9676ae6ac948e10f0201625e2aea92053
+Commit: 8b7ec2fc4df50bd44ed71df0973584488169bb44
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -19,11 +19,29 @@ Commit: aa2191d9676ae6ac948e10f0201625e2aea92053
 <details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
 
 
-**`Status code`** 139
+**`Status code`** 13
 
-**`stderr`**
-```css
-Segmentation fault (core dumped)
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,8 +1,9 @@
+
+-Welcome to the fortune teller program! 
+-
+-Please enter your name: 
+-Please enter the time of year when you were born: 
++Welcome to the fortune teller program!
++Please enter your name:
++Please enter the time of year when you were born:
+ (pick from 'spring', 'summer', 'autumn', 'winter')
+ Please enter an adjective:
+ Please enter another adjective:
++
++Here is your description:
+ You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -36,6 +54,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
+You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -48,11 +67,29 @@ Please enter another adjective:
 <details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for me in autumn</b></summary>
 
 
-**`Status code`** 139
+**`Status code`** 13
 
-**`stderr`**
-```css
-Segmentation fault (core dumped)
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,8 +1,9 @@
+
+-Welcome to the fortune teller program! 
+-
+-Please enter your name: 
+-Please enter the time of year when you were born: 
++Welcome to the fortune teller program!
++Please enter your name:
++Please enter the time of year when you were born:
+ (pick from 'spring', 'summer', 'autumn', 'winter')
+ Please enter an adjective:
+ Please enter another adjective:
++
++Here is your description:
+ I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
@@ -65,6 +102,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
+I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
